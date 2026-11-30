@@ -17,3 +17,4 @@ MyBoatAi üç repodan oluşur: `myboatai-app`, `myboatai-data`, `MyBoatAi`. Yeni
 ## Teknik kütüphane (LICO)
 - MyBoatAi'nin tüm teknik bilgisi `myboatai-app` reposunda, `docs/library/` altında (bu repo için: `data-pipeline.md` / `website.md`). İşe başlamadan önce `docs/library/INDEX.md`'yi oku; eksik bilgiyi yalnız hedefli araştır.
 - Bu repoda yapılan değişiklikler `myboatai-app/docs/library/` altındaki ilgili dosyaya işlenir (protokol: `myboatai-app/CLAUDE.md`).
+- Ofis kuralı: tüm iş `ofis` dalında yapılır; `main`'e yalnız kullanıcı onayıyla geçilir. Ekip ve kurallar: `myboatai-app/.claude/agents/README.md`. Repoya geçici dosya veya çıktı bırakılmaz.
