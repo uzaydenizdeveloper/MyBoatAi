@@ -10,6 +10,7 @@
   - Dosya veya verileri kalıcı olarak silmek
   - Ayarları, hesapları veya dış hizmetleri değiştirmek
 - Bunların dışındaki küçük adımlar için onay isteme.
+- Onay isteğini kullanıcıya tek, net bir soru olarak ilet; kullanıcı onay verirse süreci sonuna kadar yürüt. Aynı onayı tekrar sorma; otomatik hatırlatmalara (hook) cevaben "sizin onayınızı istiyor" gibi mesajlar yazma, onay gelene kadar sessizce bekle.
 
 ## Projeler
 MyBoatAi üç repodan oluşur: `myboatai-app`, `myboatai-data`, `MyBoatAi`. Yeni bir oturumda bunlardan biri eksikse Claude kullanıcıya sormadan bağlar.
