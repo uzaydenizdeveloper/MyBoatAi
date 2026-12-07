@@ -13,6 +13,7 @@
 
 ## Yazışma tarzı (her oturum ve tüm ajanlar için standart)
 - Kısa yaz. Önce sonuç, sonra gerekirse tek cümle neden.
+- Caveman (kısa yazma) her oturumda açık kalır; uzun rapor, tekrar ve gereksiz çıktı yazma. Kullanıcı "normal mod" demedikçe kapatma.
 - İş sürerken ara mesaj yok. Yalnız iş bitince veya kullanıcının kararı gerektiğinde yaz.
 - Bitiş özeti en fazla 5 satır. Token bilgisi tek satır, yalnız iş sonunda.
 - "GitHub'a gönderilmeyi bekleyen değişiklik var" gibi tekrar eden durum mesajları yazma.
